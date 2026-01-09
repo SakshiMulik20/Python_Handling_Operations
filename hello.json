@@ -1,0 +1,8 @@
+{
+  "mall_name": "City Mall",
+  "city": "Mumbai",
+  "total_shops": 25,
+  "parking_available": true,
+  "opening_time": "10:00 AM",
+  "closing_time": "10:00 PM"
+}
